@@ -1,0 +1,13 @@
+name: ml-trading
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy>=1.22
+  - pandas>=1.4,<2.2
+  - scipy>=1.7
+  - matplotlib>=3.5
+  - seaborn>=0.11
+  - joblib>=1.1
+  - pytest>=7.1
