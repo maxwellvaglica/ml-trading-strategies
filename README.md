@@ -39,7 +39,7 @@ Each folder has its own `README.md` with the experiment design, decisions, and r
 
 ```bash
 git clone <this-repo>
-cd ML4T_2024Fall
+cd ml-trading-strategies
 
 # Option A: pip
 python -m venv .venv && source .venv/bin/activate
